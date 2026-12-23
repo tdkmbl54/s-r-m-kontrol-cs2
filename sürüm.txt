@@ -1,0 +1,47 @@
+# ==============================================================================
+# TDKMBL - UZAKTAN DURUM VE KONTROL DOSYASI (status.txt)
+# ==============================================================================
+# Son Guncelleme : 2026-12-23
+# Not            : Bu dosyayi degistirdikten sonra GitHub Raw linkinin
+#                  guncellenmesi genellikle 1-5 dakika surebilir.
+# ==============================================================================
+
+[GENEL]
+# 1 = Program aktif (normal calisir)
+# 0 = Program kapali (kill-switch devrede, yukleme/enjeksiyon durdurulur)
+aktif=1
+
+# 0 = Normal mod
+# 1 = Bakim modu (sadece mesaj gosterilir, calismaz)
+bakim=0
+
+# Guncel istemci/DLL surumu (EXE icindeki surumle karsilastirmak icin)
+surum=1.0.0
+
+[MESAJLAR]
+# aktif=0 oldugunda kullaniciya gosterilecek mesaj
+kapali_mesaj=TDKMBL su an gecici olarak devre disi birakildi. Daha sonra tekrar deneyin.
+
+# bakim=1 oldugunda gosterilecek mesaj
+bakim_mesaj=CS2 guncellemesi nedeniyle bakim yapiliyor. Yeni surum hazir olunca aktif edilecektir.
+
+# Eski surum kullananlara gosterilecek mesaj
+guncelleme_mesaj=Yeni bir TDKMBL surumu mevcut! Lutfen guncel dosyayi indirin.
+
+# Program acilirken konsola/bildirime basilacak kisa duyuru (bos birakilabilir)
+duyuru=TDKMBL v1.0.0 aktif. Iyi oyunlar!
+
+[OZELLIKLER]
+# Alt modulleri tek tek acip kapatmak icin (1 = acik, 0 = kapali)
+skin_changer=1
+knife_changer=1
+glove_changer=1
+menu_ui=1
+
+[GUVENLIK]
+# 1 = Sunucuya ulasilamazsa program kapanir (fail-closed / en guvenli)
+# 0 = Internet yoksa da calismaya devam eder (fail-open)
+baglanti_zorunlu=1
+
+# Tekrar kontrol suresi (saniye cinsinden, ornek: 300 = 5 dakika)
+kontrol_araligi_sn=300
