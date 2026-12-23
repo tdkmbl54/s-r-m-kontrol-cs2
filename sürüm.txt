@@ -16,7 +16,7 @@ aktif=1
 bakim=0
 
 # Guncel istemci/DLL surumu (EXE icindeki surumle karsilastirmak icin)
-surum=2.0.0
+surum=1.0.0
 
 [MESAJLAR]
 # aktif=0 oldugunda kullaniciya gosterilecek mesaj
