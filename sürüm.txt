@@ -13,10 +13,10 @@ aktif=1
 
 # 0 = Normal mod
 # 1 = Bakim modu (sadece mesaj gosterilir, calismaz)
-bakim=1
+bakim=0
 
 # Guncel istemci/DLL surumu (EXE icindeki surumle karsilastirmak icin)
-surum=1.0.0
+surum=2.0.0
 
 [MESAJLAR]
 # aktif=0 oldugunda kullaniciya gosterilecek mesaj
@@ -29,7 +29,7 @@ bakim_mesaj=CS2 guncellemesi nedeniyle bakim yapiliyor. Yeni surum hazir olunca 
 guncelleme_mesaj=Yeni bir TDKMBL surumu mevcut! Lutfen guncel dosyayi indirin.
 
 # Program acilirken konsola/bildirime basilacak kisa duyuru (bos birakilabilir)
-duyuru=TDKMBL v1.0.0 aktif. Iyi oyunlar!
+duyuru=TDKMBL aktif. Iyi oyunlar!
 
 [OZELLIKLER]
 # Alt modulleri tek tek acip kapatmak icin (1 = acik, 0 = kapali)
